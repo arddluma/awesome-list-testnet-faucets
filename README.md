@@ -87,6 +87,8 @@ https://getblock.io/faucet/eth-sepolia/
 
 https://cloud.google.com/application/web3/faucet/ethereum/sepolia/
 
+https://faucets.dev/faucet/sepolia - No-signup free daily Sepolia ETH drip (also supports Hoodi, Base Sepolia, Optimism Sepolia, Robinhood Testnet, and bulk multi-wallet delivery)
+
 ### ETH 2.0
 
 #### Kiln Testnet (beta)
@@ -100,6 +102,8 @@ https://testnet.binance.org/faucet-smart
 https://faucet.quicknode.com/binance-smart-chain/bnb-testnet
 
 https://omnifaucet.com - Drops between 0.1 - 0.05 BNB depending on demand and current supply
+
+https://faucets.dev/faucet/bsc-testnet - No-signup BSC Testnet tBNB faucet
 
 
 ## Polygon
@@ -129,6 +133,8 @@ https://www.alchemy.com/faucets/polygon-amoy
 https://faucet.polygon.technology/
 
 https://faucets.chain.link/amoy
+
+https://faucets.dev/faucet/polygon-amoy - No-signup Polygon Amoy POL faucet
 
 
 ## TRON
@@ -171,6 +177,8 @@ https://solfaucet.com/
 
 https://omnifaucet.com - Airdrops between 1 SOL indefinitely
 
+https://faucets.dev/faucet/solana-devnet - No-signup Solana Devnet SOL faucet
+
 
 ## Tezos
 
@@ -211,6 +219,8 @@ https://jelilat.github.io/near-faucet/
 ## Arbitrum
 
 https://getblock.io/faucet/arb-sepolia/
+
+https://faucets.dev/faucet/arbitrum-sepolia - No-signup Arbitrum Sepolia ETH faucet
 
 ### Arbitrum Goerli
 
