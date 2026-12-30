@@ -87,7 +87,7 @@ https://getblock.io/faucet/eth-sepolia/
 
 https://cloud.google.com/application/web3/faucet/ethereum/sepolia/
 
-https://faucets.dev/faucet/sepolia - No-signup free daily Sepolia ETH drip (also supports Hoodi, Base Sepolia, Optimism Sepolia, Robinhood Testnet, and bulk multi-wallet delivery)
+https://faucets.dev/faucet/sepolia - No-signup free daily Sepolia ETH drip (also supports Ink Sepolia, Hoodi, Base Sepolia, Optimism Sepolia, Robinhood Testnet, and bulk multi-wallet delivery)
 
 ### ETH 2.0
 
